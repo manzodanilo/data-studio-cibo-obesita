@@ -1,2 +1,2 @@
-![banner](banner-Python.png)
+![banner](banner.png)
 # data-studio-cibo-obesita
