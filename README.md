@@ -1,8 +1,7 @@
 ![banner](banner.png)
-# data-studio-cibo-obesita
-# Consumi alimentari e obesità nel mondo — Looker Studio (ex Data Studio)
+# Consumi alimentari e obesità nel mondo — Data Studio
 
-**Dashboard interattiva:** [apri su Looker Studio](https://datastudio.google.com/reporting/9e049928-e0ba-4dfd-9f07-0300fda125e3)
+**Dashboard interattiva:** [apri su Data Studio](https://datastudio.google.com/reporting/9e049928-e0ba-4dfd-9f07-0300fda125e3)
 
 Progetto del modulo Data Studio del Master in Data Science, Analytics e Agenti AI di [start2impact](https://www.start2impact.it/).
 
