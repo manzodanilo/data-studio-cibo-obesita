@@ -27,5 +27,5 @@ Connettore Google Sheets · unione dati (blend) · campi calcolati · mappa geog
 - È un'associazione, non una causa: per capire le cause servono altri dati.
 
 ## Limiti e prossimi passi
-- Le 11 categorie non coprono tutta la dieta: la somma per Paese va dal 19% al 48%. I confronti tra Paesi restano validi, ma le quote non sono "% della dieta completa". Prossimo passo: includere tutti i gruppi alimentari.
+- Le 11 categorie non coprono tutta la dieta: la somma per Paese va dal 19% al 48%. I confronti tra Paesi restano validi, ma le quote non sono una "% della dieta completa". Perciò sarà necessario includere tutti i gruppi alimentari in un'analisi successiva.
 - Integrare altre variabili, soprattutto il reddito pro capite, poi stile di vita, attività fisica e quota di alimenti ultraprocessati.
