@@ -6,7 +6,7 @@
 Progetto del modulo Data Studio del Master in Data Science, Analytics e Agenti AI di [start2impact](https://www.start2impact.it/).
 
 ## Obiettivi
-- Analizzare come si distribuiscono 11 categorie di alimenti in 170 Paesi.
+- Analizzare come si distribuiscono 11 categorie di alimenti in 167 Paesi.
 - Capire come cambiano le abitudini alimentari da un Paese all'altro.
 - Verificare se esiste un legame tra le categorie di cibi e la percentuale di obesità.
 
